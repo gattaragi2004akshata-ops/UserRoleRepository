@@ -1,0 +1,6 @@
+@UserRoleProject_HostAddress = http://localhost:5089
+
+GET {{UserRoleProject_HostAddress}}/api/usercontroller/
+Accept: application/json
+
+###

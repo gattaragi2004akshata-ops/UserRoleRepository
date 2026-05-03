@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|c:\\users\\akshata\\source\\repos\\userroleproject\\userroleproject\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|solutionrelative:userroleproject\\model\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|c:\\users\\akshata\\source\\repos\\userroleproject\\userroleproject\\model\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|solutionrelative:userroleproject\\model\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|c:\\users\\akshata\\source\\repos\\userroleproject\\userroleproject\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|solutionrelative:userroleproject\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|c:\\users\\akshata\\source\\repos\\userroleproject\\userroleproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|solutionrelative:userroleproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|c:\\users\\akshata\\source\\repos\\userroleproject\\userroleproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|solutionrelative:userroleproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|c:\\users\\akshata\\source\\repos\\userroleproject\\userroleproject\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|solutionrelative:userroleproject\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|c:\\users\\akshata\\source\\repos\\userroleproject\\userroleproject\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|solutionrelative:userroleproject\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|c:\\users\\akshata\\source\\repos\\userroleproject\\userroleproject\\userroleproject.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|solutionrelative:userroleproject\\userroleproject.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|c:\\users\\akshata\\source\\repos\\userroleproject\\userroleproject\\userroleproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3068CF7D-D45A-8A3A-25EB-93C13E8DEF67}|UserRoleProject\\UserRoleProject.csproj|solutionrelative:userroleproject\\userroleproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRoleProject.http",
+              "DocumentMoniker": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\UserRoleProject.http",
+              "RelativeDocumentMoniker": "UserRoleProject\\UserRoleProject.http",
+              "ToolTip": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\UserRoleProject.http",
+              "RelativeToolTip": "UserRoleProject\\UserRoleProject.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-04-09T11:02:50.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\Model\\Role.cs",
+              "RelativeDocumentMoniker": "UserRoleProject\\Model\\Role.cs",
+              "ToolTip": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\Model\\Role.cs",
+              "RelativeToolTip": "UserRoleProject\\Model\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T07:46:10.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\DTOs\\LoginDto.cs",
+              "RelativeDocumentMoniker": "UserRoleProject\\DTOs\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\DTOs\\LoginDto.cs",
+              "RelativeToolTip": "UserRoleProject\\DTOs\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:12:38.08Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "UserRoleProject\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "UserRoleProject\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:12:08.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\Model\\User.cs",
+              "RelativeDocumentMoniker": "UserRoleProject\\Model\\User.cs",
+              "ToolTip": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\Model\\User.cs",
+              "RelativeToolTip": "UserRoleProject\\Model\\User.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA5wBMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T07:50:00.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\Program.cs",
+              "RelativeDocumentMoniker": "UserRoleProject\\Program.cs",
+              "ToolTip": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\Program.cs",
+              "RelativeToolTip": "UserRoleProject\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T08:01:36.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserRoleProject.csproj",
+              "DocumentMoniker": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\UserRoleProject.csproj",
+              "RelativeDocumentMoniker": "UserRoleProject\\UserRoleProject.csproj",
+              "ToolTip": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\UserRoleProject.csproj",
+              "RelativeToolTip": "UserRoleProject\\UserRoleProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-09T11:04:32.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\appsettings.json",
+              "RelativeDocumentMoniker": "UserRoleProject\\appsettings.json",
+              "ToolTip": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\appsettings.json",
+              "RelativeToolTip": "UserRoleProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-09T07:41:36.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "UserRoleProject\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\AKSHATA\\source\\repos\\UserRoleProject\\UserRoleProject\\Controllers\\UserController.cs",
+              "RelativeToolTip": "UserRoleProject\\Controllers\\UserController.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAgwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-09T09:16:35.374Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
